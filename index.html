@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Online Shopping System</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header>
+<nav>
+<a href="index.html">Home</a>
+<a href="products.html">Products</a>
+<a href="cart.html">Cart</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+</nav>
+</header>
+
+<main>
+
+<section class="hero">
+
+    <h1>Welcome to Online Shopping System</h1>
+    <p>Shop your favourite products anytime.</p>
+
+    <img src="https://www.shutterstock.com/shutterstock/photos/617459669/display_1500/stock-vector-shopping-sale-postcard-vector-products-business-background-icons-abstraction-617459669.jpg"
+         width="500"
+         alt="Shopping">
+
+    <br><br>
+
+    <button onclick="shopNow()">Shop Now</button>
+
+    <p id="date"></p>
+
+</section>
+
+</main>
+
+<footer>
+<p>Online Shopping System © 2026</p>
+</footer>
+
+<script>
+function shopNow() {
+    alert("Welcome! Explore our amazing products.");
+    window.location.href = "products.html";
+}
+
+document.getElementById("date").innerHTML =
+"Today's Date: " + new Date().toDateString();
+</script>
+
+</body>
+</html>
